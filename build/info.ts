@@ -1,4 +1,4 @@
-import type { Plugin } from "vite";
+import type { Plugin } from "@voidzero-dev/vite-plus";
 import gradient from "gradient-string";
 import { getPackageSize } from "./utils";
 import dayjs, { type Dayjs } from "dayjs";

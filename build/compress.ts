@@ -1,4 +1,4 @@
-import type { Plugin } from "vite";
+import type { Plugin } from "@voidzero-dev/vite-plus";
 import { isArray } from "@pureadmin/utils";
 import compressPlugin from "vite-plugin-compression";
 
