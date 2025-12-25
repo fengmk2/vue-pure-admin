@@ -1,6 +1,10 @@
 import { getPluginsList } from "./build/plugins";
 import { include, exclude } from "./build/optimize";
-import { type UserConfigExport, type ConfigEnv, loadEnv } from "vite";
+import {
+  type UserConfigExport,
+  type ConfigEnv,
+  loadEnv
+} from "@voidzero-dev/vite-plus";
 import {
   root,
   alias,
